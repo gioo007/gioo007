@@ -57,4 +57,4 @@
 
 ---
 
-**Contacts** · [Portfolio](https://giovanni-ayman.me) · [LinkedIn](https://www.linkedin.com/in/giovanni-ayman) · [Email](mailto:gioayman344@gmail.com)
+**Contacts** · [Portfolio](https://giovanni-ayman.me) · [LinkedIn](https://www.linkedin.com/in/giovanni-ayman)
